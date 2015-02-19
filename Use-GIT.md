@@ -57,10 +57,3 @@ If you don't want to keep entering username when pushing or pulling, then use a 
 are a bit more complicated but makes for a much cleaner commit history, especially with lots of branches
 * Don't push immediately after a pull, always rebuild and retest before pushing to remote
 
-## SVN
-
-Best practices regarding svn
-
-## TFS
-
-Best practices regarding tfs
